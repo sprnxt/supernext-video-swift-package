@@ -16,8 +16,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "GreenVideoSDK",
-            url: "https://github.com/sprnxt/supernext-video-swift-package/releases/download/2.0.96/GreenVideoSDK.xcframework.zip",
-            checksum: "c31ab06cf9af34e3884d11e8c0a860a27b17eb4645356913cb9ef373727c5a55"
+            url: "https://github.com/sprnxt/supernext-video-swift-package/releases/download/2.0.97/GreenVideoSDK.xcframework.zip",
+            checksum: "d00b33537e031f14a53749996b5200e3f84eb523793c3dba0924000112b648c1"
         ),
         .target(
             name: "GreenVideoSDKWrapper",
